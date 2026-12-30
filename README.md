@@ -1,6 +1,6 @@
 ## Acesse:
 
-https://css-scale-generator.netlify.app/
+https://geradordecss.netlify.app/
 
 ## Para que serve? O que faz?
 
